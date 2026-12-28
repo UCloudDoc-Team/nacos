@@ -13,3 +13,5 @@
   - [迁移指南](/nacos/migration-guide.md)
 - 计费
   - [计费说明](/nacos/billing.md)
+- 性能测试
+  - [性能测试](/nacos/performance-test.md)
