@@ -19,7 +19,7 @@
 ![nacos-instance-settings.png](/images/nacos-instance-settings.png)
 管理账号固定为 `nacos`。
 
-密码用于 Nacos 控制台登录与管理接口认证，须为 8–32 位可见 ASCII 字符，包含字母和数字，不能包含空格、双引号或反斜杠，请妥善保存。
+密码用于 Nacos 控制台登录，须为 8–32 位可见 ASCII 字符，包含字母和数字，不能包含空格、双引号或反斜杠，请妥善保存。
 
 ## 实例列表
 
