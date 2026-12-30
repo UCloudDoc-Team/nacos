@@ -3,7 +3,7 @@
 ## 实例创建
 
 ![nacos-instance-create.png](/images/nacos-instance-create.png)
-用户可点击“创建实例”按钮，选择所需配置创建注册配置中心实例。
+点击“创建实例”按钮，选择所需配置创建注册配置中心实例。
 
 ### 实例版本
 
